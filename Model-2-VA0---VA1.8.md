@@ -12,7 +12,9 @@ While test-fitting the board, you will see the legs from other components protru
 [![](https://github.com/tianfeng33/triple-bypass-Version-2/blob/master/Install/M2VA0%20-%20Trimming%20-%20Preview.png?raw=true)](https://github.com/tianfeng33/triple-bypass-Version-2/blob/master/Install/M2VA0%20-%20Trimming.png)
 
 ### Sever RGB Lines & Remove EMI Filter (EM3)
-It is recommended that you cut the traces to the R, G, and B lines in order to isolate the signals exlusively from the Triple Bypass Board. Removing the EMI filter (EM3) will remove the 5v connection from the DIN as well. This can be done by flooding the 3 vias with solder and gently pushing the pins through. This will result in a cleaner picture and less video noise overall in the output. 
+It is recommended that you cut the traces to the R, G, and B lines in order to isolate the signals exclusively from the Triple Bypass Board. I recommend using a craft knife to carefully cut through the RGB pins in the 2 places indicated.  Test for continuity to ensure that they are truly severed.
+
+Then remove the EMI filter (EM3), w hich will disrupt the 5v connection from the DIN. This can be done by flooding the 3 vias with solder and gently pushing the pins through. This will result in a cleaner picture and less video noise overall in the output. 
 
 Bottom / Top
 
