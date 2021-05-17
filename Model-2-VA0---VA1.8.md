@@ -20,7 +20,7 @@ While test-fitting the board, you will see the legs from other components protru
 ### Sever RGB Lines 
 It is recommended that you cut the traces to the R, G, and B lines in order to isolate the signals exclusively from the Encoder to get the cleanest signal to the Triple Bypass Board. I recommend using a craft knife to carefully cut through the RGB traces in 2 separate places to ensure the cut.  Test for continuity to ensure that they are truly severed.  
 
-[![](https://github.com/tianfeng33/triple-bypass-Version-2/blob/master/Install/VA0VA1.8/MSVA0%20-%20RGB%20-%20Preview.png?raw=true)](https://github.com/tianfeng33/triple-bypass-Version-2/blob/master/Install/VA0VA1.8/MSVA0%20-%20RGB.jpg?raw=true)
+[![](https://github.com/tianfeng33/triple-bypass-Version-2/blob/master/Install/VA0VA1.8/MSVA0%20-%20RGB%20-%20Preview.png?raw=true)](https://github.com/tianfeng33/triple-bypass-Version-2/blob/master/Install/VA0VA1.8/MSVA0%20-%20RGB.png?raw=true)
 
 __OPTIONAL__
 If you'd prefer to keep the composite video signal, there is another method outlined at the bottom.
